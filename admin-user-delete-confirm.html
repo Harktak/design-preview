@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Harktak admin - user delete</title>
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="extra.css"><link rel="stylesheet" href="proto.css">
+</head>
+<body><div class="frame flex">
+<aside class="flex h-full w-[248px] shrink-0 flex-col border-r border-line bg-white">
+  <div class="flex h-[76px] shrink-0 items-center gap-3 border-b border-line px-5">
+    <span class="grid size-9 place-items-center rounded-xl bg-brand text-[15px] font-bold text-white">H</span>
+    <span class="text-[15px] font-bold leading-[1.15] text-brand">Harktak</span>
+  </div>
+  <div class="px-3 py-5">
+    <p class="px-3 pb-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">Operations</p>
+    <a class="hk hk-block" href="admin-packages.html"><div class="mb-1 flex h-10 items-center gap-3 rounded-xl px-3 text-[13px] text-muted font-medium border border-transparent"><svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  <path d="M12 22V12" />
+  <path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" />
+  <path d="m7.5 4.27 9 5.15" /></svg><span>Packages</span></div><a class="hk hk-block" href="admin-exercises.html"></a><div class="mb-1 flex h-10 items-center gap-3 rounded-xl px-3 text-[13px] text-muted font-medium border border-transparent"><svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6" />
+  <path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z" />
+  <path d="m21.5 21.5-1.4-1.4" />
+  <path d="M3.9 3.9 2.5 2.5" />
+  <path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z" /></svg><span>Exercises</span></div><a class="hk hk-block" href="admin-users.html"></a><div class="mb-1 flex h-10 items-center gap-3 rounded-xl px-3 text-[13px] bg-tint text-brand font-semibold border border-[#bfe4f0]"><svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg><span>Users</span></div><a class="hk hk-block" href="admin-subscriptions.html"></a><div class="mb-1 flex h-10 items-center gap-3 rounded-xl px-3 text-[13px] text-muted font-medium border border-transparent"><svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2" />
+  <line x1="2" x2="22" y1="10" y2="10" /></svg><span>Subscriptions</span></div></a>
+    <p class="px-3 pb-2 pt-7 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">Account</p>
+    <a class="hk hk-block" href="admin-profile.html"><div class="mb-1 flex h-10 items-center gap-3 rounded-xl border border-transparent px-3 text-[13px] font-medium text-muted"><svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" /></svg><span>My profile</span></div></a>
+    <a class="hk hk-block" href="admin-login.html"><div class="flex h-10 items-center gap-3 rounded-xl border border-transparent px-3 text-[13px] font-medium text-muted"><svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+  <polyline points="16 17 21 12 16 7" />
+  <line x1="21" x2="9" y1="12" y2="12" /></svg><span>Sign out</span></div></a>
+  </div>
+  <div class="mt-auto border-t border-line p-3">
+    <div class="flex items-center gap-3 rounded-xl bg-[#f3f8fb] px-2.5 py-2.5">
+      <span class="grid size-9 place-items-center rounded-full bg-navy text-[11px] font-bold text-white">AZ</span>
+      <span class="text-[12px] font-semibold leading-[1.25] text-brand">Amr Zayed<span class="block text-[10px] font-normal text-muted">Administrator</span></span>
+    </div>
+  </div>
+</aside>
+<div class="flex h-full min-w-0 flex-1 flex-col">
+<header class="flex h-[76px] shrink-0 items-center justify-between border-b border-line bg-white px-8">
+  <div class="flex items-center gap-2.5"><a class="hk" href="admin-packages.html"><span class="text-[12px] text-muted">Operations</span></a><span class="text-[12px] text-line">/</span><a class="hk" href="admin-users.html"><span class="text-[12px] text-muted">Users</span></a><span class="text-[12px] text-line">/</span><span class="text-[12px] font-semibold text-brand">Nadia Mansour</span></div>
+  <div class="flex items-center gap-3">
+    
+    <span class="flex items-center gap-1.5 text-[12px] text-muted"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4" />
+  <path d="M16 2v4" />
+  <rect width="18" height="18" x="3" y="4" rx="2" />
+  <path d="M3 10h18" /></svg>Fri, Dec 18, 2026</span>
+    <span class="h-5 w-px bg-line"></span>
+    <a class="hk" href="admin-profile.html"><span class="inline-flex items-center gap-2 rounded-full border border-line bg-white px-1 py-1 pr-3">
+      <span class="grid size-7 place-items-center rounded-full bg-navy text-[10px] font-bold text-white">AZ</span>
+      <span class="text-[12px] font-semibold text-brand">Amr Zayed</span>
+      <svg class="shrink-0 text-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+    </span></a>
+  </div>
+</header>
+<main class="flex-1 px-8 py-6">
+<div class="flex items-start justify-between">
+  <div class="flex items-center gap-4">
+    <span class="grid size-14 place-items-center rounded-2xl bg-tint text-[17px] font-bold text-brand">NM</span>
+    <div>
+      <div class="flex items-center gap-2">
+        <h1 class="text-[26px] font-bold leading-none text-brand">Nadia Mansour</h1>
+        <span class="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-[3px] text-[11px] font-semibold bg-white text-brand border-line"><span class="size-[5px] rounded-full" style="background:#164e63"></span>Patient</span><span class="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-[3px] text-[11px] font-semibold bg-[#e8f5ec] text-[#1b6b3a] border-[#bfe3cb]"><span class="size-[5px] rounded-full" style="background:#1b6b3a"></span>Active</span>
+      </div>
+      <p class="mt-2 text-[12px] text-muted">nadia.mansour@email.com · Joined Nov 3, 2026 · Last active today, 09:12</p>
+    </div>
+  </div>
+  <div class="flex items-center gap-2.5">
+    <a class="hk" href="admin-user-reset-sent.html"><span class="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-line bg-white px-4 text-[13px] font-semibold text-brand"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" />
+  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>Send password reset</span></a>
+    <a class="hk" href="admin-user-suspend-confirm.html"><span class="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-[#f0d6ac] bg-white px-4 text-[13px] font-semibold text-[#8a4b0f]"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="m4.9 4.9 14.2 14.2" /></svg>Suspend account</span></a>
+    <span class="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-[#e3b4b4] bg-white px-4 text-[13px] font-semibold text-[#9b1c1c]"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18" />
+  <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+  <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+  <line x1="10" x2="10" y1="11" y2="17" />
+  <line x1="14" x2="14" y1="11" y2="17" /></svg>Delete account</span>
+  </div>
+</div>
+<div class="mt-6"><div class="grid grid-cols-[1fr_348px] items-start gap-6">
+  <div class="space-y-6">
+    <section class="rounded-2xl border border-line bg-white shadow-soft">
+      <div class="flex h-[58px] items-center justify-between border-b border-line px-5">
+  <div>
+    <h2 class="text-[15px] font-bold text-brand">Profile details</h2>
+    <p class="mt-0.5 text-[11px] text-muted">Saved from the patient's own account</p>
+  </div>
+  <div class="flex items-center gap-2"><span class="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-line bg-white px-4 text-[13px] font-semibold text-brand"><svg class="shrink-0" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" /></svg>Edit</span></div>
+</div>
+      <div class="grid grid-cols-3 gap-3 p-5"><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Email address</p><p class="mt-1 text-[13px] font-semibold text-brand">nadia.mansour@email.com</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Phone number</p><p class="mt-1 text-[13px] font-semibold text-brand">+20 100 123 4567</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Date of birth</p><p class="mt-1 text-[13px] font-semibold text-brand">May 14, 1994</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Gender</p><p class="mt-1 text-[13px] font-semibold text-brand">Female</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Country</p><p class="mt-1 text-[13px] font-semibold text-brand">Egypt</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Interface language</p><p class="mt-1 text-[13px] font-semibold text-brand">English</p></div></div>
+    </section>
+    <section class="rounded-2xl border border-line bg-white shadow-soft">
+      <div class="flex h-[58px] items-center justify-between border-b border-line px-5">
+  <div>
+    <h2 class="text-[15px] font-bold text-brand">Subscription</h2>
+    <p class="mt-0.5 text-[11px] text-muted">Standard · 199 EGP per month</p>
+  </div>
+  <div class="flex items-center gap-2"><span class="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-[3px] text-[11px] font-semibold bg-[#e8f5ec] text-[#1b6b3a] border-[#bfe3cb]"><span class="size-[5px] rounded-full" style="background:#1b6b3a"></span>Active</span></div>
+</div>
+      <div class="p-5">
+        <div class="grid grid-cols-4 gap-3"><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Started</p><p class="mt-1 text-[12px] font-semibold text-brand">Nov 13, 2026</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Renews</p><p class="mt-1 text-[12px] font-semibold text-brand">Jan 13, 2027</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Sessions this week</p><p class="mt-1 text-[12px] font-semibold text-brand">2 of unlimited</p></div><div class="rounded-xl border border-line bg-[#f3f8fb] px-3.5 py-2.5"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Report level</p><p class="mt-1 text-[12px] font-semibold text-brand">Full</p></div></div>
+        <div class="mt-3 flex items-center gap-2 rounded-xl border border-[#bfe4f0] bg-tint px-4 py-2.5 text-[11px] font-medium text-brand">
+          <svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 16v-4" />
+  <path d="M12 8h.01" /></svg><span>PDF sharing is included on Standard. Every full report can be exported as a PDF.</span>
+        </div>
+      </div>
+    </section>
+    <section class="rounded-2xl border border-line bg-white shadow-soft">
+      <div class="flex h-[58px] items-center justify-between border-b border-line px-5">
+  <div>
+    <h2 class="text-[15px] font-bold text-brand">Recent sessions</h2>
+    <p class="mt-0.5 text-[11px] text-muted">Last three, newest first</p>
+  </div>
+  <div class="flex items-center gap-2"><span class="text-[11px] text-muted">24 in total</span></div>
+</div>
+      <div class="px-5 pb-2"><div class="flex items-center justify-between border-b border-line py-2"><span><span class="block text-[12px] font-semibold text-brand">Cat-Cow Stretch</span><span class="block text-[10px] text-muted">Dec 16, 2026 · 12 of 12 repetitions · 6 min</span></span><span class="rounded-full border border-line bg-[#f3f8fb] px-2.5 py-[3px] text-[10px] font-semibold text-brand">Completed</span></div><div class="flex items-center justify-between border-b border-line py-2"><span><span class="block text-[12px] font-semibold text-brand">Seated Knee Extension</span><span class="block text-[10px] text-muted">Dec 14, 2026 · 10 of 10 repetitions · 8 min</span></span><span class="rounded-full border border-line bg-[#f3f8fb] px-2.5 py-[3px] text-[10px] font-semibold text-brand">Completed</span></div><div class="flex items-center justify-between border-b border-line py-2"><span><span class="block text-[12px] font-semibold text-brand">Glute Bridge</span><span class="block text-[10px] text-muted">Dec 12, 2026 · 8 of 12 repetitions · 5 min</span></span><span class="rounded-full border border-line bg-[#f3f8fb] px-2.5 py-[3px] text-[10px] font-semibold text-brand">Completed</span></div></div>
+    </section>
+  </div>
+  <div class="space-y-6">
+    <section class="rounded-2xl border border-line bg-white shadow-soft">
+      <div class="flex h-[58px] items-center justify-between border-b border-line px-5">
+  <div>
+    <h2 class="text-[15px] font-bold text-brand">Activity</h2>
+    <p class="mt-0.5 text-[11px] text-muted">Since the account was created</p>
+  </div>
+  <div class="flex items-center gap-2"></div>
+</div>
+      <div class="px-5 pb-3 pt-1"><div class="flex items-center justify-between border-b border-line py-2"><span class="text-[12px] text-slate-600">Sessions this period</span><span class="text-[13px] font-bold text-brand">24</span></div><div class="flex items-center justify-between border-b border-line py-2"><span class="text-[12px] text-slate-600">Reports saved</span><span class="text-[13px] font-bold text-brand">24</span></div><div class="flex items-center justify-between border-b border-line py-2"><span class="text-[12px] text-slate-600">Last session</span><span class="text-[13px] font-bold text-brand">Dec 16, 2026</span></div><div class="flex items-center justify-between border-b border-line py-2"><span class="text-[12px] text-slate-600">PDF exports</span><span class="text-[13px] font-bold text-brand">6</span></div></div>
+    </section>
+    <section class="rounded-2xl border border-line bg-white shadow-soft">
+      <div class="flex h-[58px] items-center justify-between border-b border-line px-5">
+  <div>
+    <h2 class="text-[15px] font-bold text-brand">Account timeline</h2>
+    <p class="mt-0.5 text-[11px] text-muted">Newest first</p>
+  </div>
+  <div class="flex items-center gap-2"></div>
+</div>
+      <div class="px-5 pb-2"><div class="flex items-start gap-3 border-b border-line py-2"><span class="mt-1 size-1.5 shrink-0 rounded-full bg-brand"></span><span class="flex-1 text-[11px] leading-[1.4] text-slate-600">Last payment · 199 EGP, paid<span class="block text-[10px] text-muted">Dec 13, 2026</span></span></div><div class="flex items-start gap-3 border-b border-line py-2"><span class="mt-1 size-1.5 shrink-0 rounded-full bg-brand"></span><span class="flex-1 text-[11px] leading-[1.4] text-slate-600">Subscription started · Standard<span class="block text-[10px] text-muted">Nov 13, 2026</span></span></div><div class="flex items-start gap-3 border-b border-line py-2"><span class="mt-1 size-1.5 shrink-0 rounded-full bg-brand"></span><span class="flex-1 text-[11px] leading-[1.4] text-slate-600">Trial ended without a card<span class="block text-[10px] text-muted">Nov 10, 2026</span></span></div><div class="flex items-start gap-3 border-b border-line py-2"><span class="mt-1 size-1.5 shrink-0 rounded-full bg-brand"></span><span class="flex-1 text-[11px] leading-[1.4] text-slate-600">Account created<span class="block text-[10px] text-muted">Nov 3, 2026</span></span></div></div>
+    </section>
+    <section class="rounded-2xl border border-line bg-white shadow-soft p-4">
+      <p class="flex items-center gap-2 text-[13px] font-bold text-brand"><svg class="shrink-0" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></svg>What each action does</p>
+      <ul class="mt-3 space-y-2.5 text-[11px] leading-[1.5] text-slate-600">
+        <li class="flex gap-2"><span class="mt-1 size-1 shrink-0 rounded-full bg-muted"></span><span><b class="text-brand">Suspend</b> blocks sign-in at once. Sessions and reports are kept.</span></li>
+        <li class="flex gap-2"><span class="mt-1 size-1 shrink-0 rounded-full bg-muted"></span><span><b class="text-brand">Delete</b> removes 24 reports and 24 sessions for good.</span></li>
+        <li class="flex gap-2"><span class="mt-1 size-1 shrink-0 rounded-full bg-muted"></span><span>You cannot suspend or delete your own account.</span></li>
+      </ul>
+    </section>
+  </div>
+</div></div>
+</main>
+</div>
+<div class="absolute inset-0 bg-[rgba(24,59,86,0.45)]"></div>
+<div class="absolute left-1/2 top-1/2 w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-2xl border border-line bg-white p-7 shadow-soft">
+  <span class="grid size-12 place-items-center rounded-full border border-[#f0c4c4] bg-[#fdecec] text-[#9b1c1c]"><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+  <path d="M12 9v4" />
+  <path d="M12 17h.01" /></svg></span>
+  <h2 class="mt-4 text-[19px] font-bold text-brand">Delete Nadia Mansour's account?</h2>
+  <p class="mt-2 text-[12px] leading-[1.7] text-slate-600">
+    <span class="block">This removes the account, its 24 session reports and its 24 sessions.</span>
+    <span class="block">It cannot be undone.</span>
+  </p>
+  <div class="mt-4 rounded-xl border border-[#f0d6ac] bg-[#fdf3e3] px-4 py-3 text-[11px] leading-[1.6] text-[#8a4b0f]">
+    <span class="block">Her Standard subscription is cancelled immediately.</span>
+    <span class="block">No refund is issued for the current month.</span>
+  </div>
+  <div class="mt-3 flex items-center justify-end gap-2 border-t border-line pt-4">
+    <a class="hk" href="admin-user-profile.html"><span class="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-line bg-white px-4 text-[13px] font-semibold text-brand">Cancel</span></a>
+    <a class="hk" href="admin-users-deleted.html"><span class="inline-flex h-10 items-center gap-2 rounded-full bg-[#9b1c1c] px-5 text-[13px] font-semibold text-white"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18" />
+  <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+  <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+  <line x1="10" x2="10" y1="11" y2="17" />
+  <line x1="14" x2="14" y1="11" y2="17" /></svg>Delete account</span></a>
+  </div>
+</div></div>
+<div class="hkbar" id="hkbar">
+  <div class="hkrow">
+    <button class="hkbtn" id="hkback" type="button">← Back</button>
+    <span class="hkcur" title="current screen">Admin · User profile, delete confirmation</span>
+    <button class="hkbtn" id="hkjumpbtn" type="button">All 53 screens ▾</button>
+    <a class="hkbtn" href="owner-dashboard.html">Owner site →</a>
+    <span class="hkzoom"><button class="hkbtn" id="hkzo" type="button" title="zoom out">−</button><span id="hkzoomlabel">100%</span><button class="hkbtn" id="hkzi" type="button" title="zoom in">+</button><button class="hkbtn" id="hkzf" type="button" title="fit to window">Fit</button></span>
+    <span class="hkhint">Prototype aid · design only, no real data · dashed outline = not wired</span>
+  </div>
+  <div class="hkjump" id="hkjump" hidden>
+    <div class="hkcols">
+      <div><p class="hkh">Admin · 43 screens</p><ul><li><a href="admin-change-password.html">Change password form</a></li><li><a href="admin-change-password-error.html">Change password, wrong current password</a></li><li><a href="admin-exercise-disable-confirm.html">Disable an exercise, confirmation</a></li><li><a href="admin-exercise-edit.html">Edit an exercise</a></li><li><a href="admin-exercise-new.html">New exercise form</a></li><li><a href="admin-exercise-new-error.html">New exercise, validation errors</a></li><li><a href="admin-exercise-saved.html">Exercise saved</a></li><li><a href="admin-exercises.html">Exercises table</a></li><li><a href="admin-exercises-empty.html">Exercises, empty</a></li><li><a href="admin-exercises-error.html">Exercises, error</a></li><li><a href="admin-exercises-no-match.html">Exercises, no search match</a></li><li><a href="admin-login.html">Admin login</a></li><li><a href="admin-login-error.html">Admin login, error</a></li><li><a href="admin-login-loading.html">Admin login, signing in</a></li><li><a href="admin-login-suspended.html">Admin login, suspended account</a></li><li><a href="admin-package-disable-confirm.html">Disable a package, confirmation</a></li><li><a href="admin-package-edit.html">Edit a package</a></li><li><a href="admin-package-new.html">New package form</a></li><li><a href="admin-package-new-error.html">New package, validation errors</a></li><li><a href="admin-package-saved.html">Package saved</a></li><li><a href="admin-packages.html">Packages table</a></li><li><a href="admin-packages-empty.html">Packages, empty</a></li><li><a href="admin-packages-error.html">Packages, error</a></li><li><a href="admin-packages-loading.html">Packages, loading</a></li><li><a href="admin-packages-no-match.html">Packages, no search match</a></li><li><a href="admin-profile.html">Admin profile</a></li><li><a href="admin-reset-code-error.html">Reset password, wrong code</a></li><li><a href="admin-reset-password.html">Reset password, step 2 and 3</a></li><li><a href="admin-reset-request.html">Reset password, step 1</a></li><li><a href="admin-reset-success.html">Reset password, done</a></li><li><a href="admin-signout-everywhere.html">Admin sign out everywhere, confirm</a></li><li><a href="admin-subscriptions.html">Subscriptions table</a></li><li><a href="admin-subscriptions-empty.html">Subscriptions, no match</a></li><li><a href="admin-subscriptions-error.html">Subscriptions, error</a></li><li><a href="admin-user-delete-confirm.html" class="on">User profile, delete confirmation</a></li><li><a href="admin-user-profile.html">User profile</a></li><li><a href="admin-user-reset-sent.html">Password reset sent</a></li><li><a href="admin-user-suspend-confirm.html">Suspend a user, confirmation</a></li><li><a href="admin-user-suspended.html">User profile, suspended</a></li><li><a href="admin-users.html">Users table with search</a></li><li><a href="admin-users-deleted.html">User deleted</a></li><li><a href="admin-users-empty.html">Users, no search match</a></li><li><a href="admin-users-error.html">Users, error</a></li></ul></div>
+      <div><p class="hkh">Owner · 10 screens</p><ul><li><a href="owner-account-menu.html">Owner account menu</a></li><li><a href="owner-change-password.html">Owner change password form</a></li><li><a href="owner-custom-range.html">Owner custom range picker</a></li><li><a href="owner-dashboard.html">Business dashboard</a></li><li><a href="owner-dashboard-empty.html">Dashboard, empty period</a></li><li><a href="owner-dashboard-error.html">Dashboard, error</a></li><li><a href="owner-export.html">Owner export PDF</a></li><li><a href="owner-profile.html">Owner profile</a></li><li><a href="owner-profile-edit.html">Owner profile, edit</a></li><li><a href="owner-signout-everywhere.html">Owner sign out everywhere, confirm</a></li></ul></div>
+    </div>
+    <div class="hkvars"><p class="hkh">This screen's other states</p><ul><li><a href="admin-users-deleted.html">User deleted</a></li><li><a href="admin-user-profile.html">User profile</a></li></ul></div>
+  </div>
+</div>
+<script src="proto.js"></script>
+</body></html>

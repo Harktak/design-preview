@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Harktak owner - dashboard</title>
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="proto.css">
+</head>
+<body><div class="frame flex flex-col">
+<header class="flex h-[76px] shrink-0 items-center justify-between border-b border-line bg-white px-8">
+  <div class="flex items-center gap-3">
+    <span class="grid size-9 place-items-center rounded-xl bg-brand text-[15px] font-bold text-white">H</span>
+    <span class="text-[15px] font-bold leading-[1.15] text-brand">Harktak</span>
+    <span class="mx-2 h-6 w-px bg-line"></span>
+    <a class="hk" href="owner-dashboard.html"><span class="text-[13px] font-semibold text-brand">Owner console</span></a>
+    <span class="inline-flex items-center rounded-full border border-line bg-tint px-2.5 py-[3px] text-[10px] font-semibold uppercase tracking-[0.08em] text-brand ">Read-only</span>
+  </div>
+  <div class="flex items-center gap-3">
+    <span class="flex items-center gap-1.5 text-[12px] text-muted"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <polyline points="12 6 12 12 16 14" /></svg>Updated 13:40</span>
+    <span class="h-5 w-px bg-line"></span>
+    <a class="hk" href="owner-account-menu.html"><span class="inline-flex items-center gap-2 rounded-full border border-line bg-white px-1 py-1 pr-3">
+      <span class="grid size-7 place-items-center rounded-full bg-navy text-[10px] font-bold text-white">AZ</span>
+      <span class="text-[12px] font-semibold text-brand">Amr Zayed</span>
+      <svg class="shrink-0 text-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+    </span></a>
+  </div>
+</header>
+<main class="flex-1 px-8 py-6">
+<div class="flex items-start justify-between">
+  <div>
+    <h1 class="text-[30px] font-bold leading-none text-brand">Business overview</h1>
+    <p class="mt-2 text-[13px] text-slate-600">Totals for the selected period. No patient names, sessions or reports.</p>
+  </div>
+  <div class="flex items-start gap-2.5"><span class="flex h-10 items-center gap-1 rounded-full border border-line bg-white p-1"><span class="flex h-8 items-center rounded-full px-3.5 text-[12px] font-medium text-muted hk-noop" data-note="The period chips redraw the same dashboard. Not wired in this preview.">This month</span><span class="flex h-8 items-center rounded-full px-3.5 text-[12px] font-medium text-muted hk-noop" data-note="The period chips redraw the same dashboard. Not wired in this preview.">Last month</span><span class="flex h-8 items-center rounded-full px-3.5 text-[12px] font-medium text-muted hk-noop" data-note="The period chips redraw the same dashboard. Not wired in this preview.">Last 3 months</span><a class="hk" href="owner-custom-range.html"><span class="flex h-8 items-center rounded-full bg-navy px-3.5 text-[12px] font-semibold text-white">Custom range</span></a></span>
+<span class="inline-flex items-center gap-2"><a class="hk" href="owner-export.html"><span class="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-line bg-white px-4 text-[13px] font-semibold text-brand"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <polyline points="7 10 12 15 17 10" />
+  <line x1="12" x2="12" y1="15" y2="3" /></svg>Export PDF</span></a><span class="inline-flex items-center rounded-full border border-line bg-tint px-2.5 py-[3px] text-[10px] font-semibold uppercase tracking-[0.08em] text-brand ">Optional</span></span></div>
+</div>
+<div class="mt-3 flex items-center justify-between">
+  <p class="flex items-center gap-1.5 text-[11px] font-medium text-brand"><svg class="shrink-0" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4" />
+  <path d="M16 2v4" />
+  <rect width="18" height="18" x="3" y="4" rx="2" />
+  <path d="M3 10h18" /></svg>Period: Jan 1 – Jan 31, 2027 · 31 days</p>
+  <p class="text-[11px] text-muted">Revenue counts successful payments only. Failed payments are excluded.</p>
+</div>
+<div class="mt-6"><div><div class="flex gap-4">
+<div class="rounded-2xl border border-line bg-white shadow-soft w-[262px] px-5 py-4">
+  <div class="flex items-start justify-between">
+    <p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Total patients</p>
+    <span class="grid size-7 place-items-center rounded-full bg-tint text-brand"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></span>
+  </div>
+  <p class="mt-2 text-[25px] font-bold leading-none text-brand">1,284</p>
+  <p class="mt-2 text-[10px] text-muted">All accounts, all time</p>
+</div>
+<div class="rounded-2xl border border-line bg-white shadow-soft w-[262px] px-5 py-4">
+  <div class="flex items-start justify-between">
+    <p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Active subscriptions</p>
+    <span class="grid size-7 place-items-center rounded-full bg-tint text-brand"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.801 10A10 10 0 1 1 17 3.335" />
+  <path d="m9 11 3 3L22 4" /></svg></span>
+  </div>
+  <p class="mt-2 text-[25px] font-bold leading-none text-brand">486</p>
+  <p class="mt-2 text-[10px] text-muted">Currently active</p>
+</div>
+<div class="rounded-2xl border border-line bg-white shadow-soft w-[262px] px-5 py-4">
+  <div class="flex items-start justify-between">
+    <p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">New subscribers</p>
+    <span class="grid size-7 place-items-center rounded-full bg-tint text-brand"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <line x1="19" x2="19" y1="8" y2="14" />
+  <line x1="22" x2="16" y1="11" y2="11" /></svg></span>
+  </div>
+  <p class="mt-2 text-[25px] font-bold leading-none text-brand">0</p>
+  <p class="mt-2 text-[10px] text-muted">In the selected period</p>
+</div>
+<div class="rounded-2xl border border-line bg-white shadow-soft w-[262px] px-5 py-4">
+  <div class="flex items-start justify-between">
+    <p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Revenue</p>
+    <span class="grid size-7 place-items-center rounded-full bg-tint text-brand"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+  <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></svg></span>
+  </div>
+  <p class="mt-2 text-[25px] font-bold leading-none text-brand">0 EGP</p>
+  <p class="mt-2 text-[10px] text-muted">Successful payments only</p>
+</div>
+<div class="rounded-2xl border border-line bg-white shadow-soft w-[262px] px-5 py-4">
+  <div class="flex items-start justify-between">
+    <p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Training sessions</p>
+    <span class="grid size-7 place-items-center rounded-full bg-tint text-brand"><svg class="shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></svg></span>
+  </div>
+  <p class="mt-2 text-[25px] font-bold leading-none text-brand">0</p>
+  <p class="mt-2 text-[10px] text-muted">In the selected period</p>
+</div>
+</div></div>
+<div class="mt-5"><section class="rounded-2xl border border-line bg-white shadow-soft w-[1376px]">
+  <div class="flex h-[58px] items-center justify-between border-b border-line px-5">
+  <div>
+    <h2 class="text-[15px] font-bold text-brand">Revenue by month</h2>
+    <p class="mt-0.5 text-[11px] text-muted">No payments recorded for the selected period</p>
+  </div>
+  <div class="flex items-center gap-2"><span class="rounded-full border border-[#bfe4f0] bg-tint px-2.5 py-[3px] text-[10px] font-semibold text-brand">0 payments in this period</span></div>
+</div>
+  <div class="flex h-[190px] flex-col items-center justify-center">
+    <span class="grid size-12 place-items-center rounded-full border border-line bg-[#f3f8fb] text-muted"><svg class="shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" /></svg></span>
+    <p class="mt-3 text-[12px] font-semibold text-brand">No payments in this period</p>
+    <p class="mt-1 text-[11px] text-muted">The chart fills in as soon as a payment succeeds. This is an empty period, not an error.</p>
+  </div>
+</section></div>
+<div class="mt-5">
+  <div class="mb-2 flex items-end justify-between">
+    <div><h2 class="text-[15px] font-bold text-brand">Revenue and subscribers by package</h2>
+      <p class="mt-0.5 text-[11px] text-muted">Basic, Standard and Premium side by side for the selected period.</p></div>
+    <p class="text-[11px] text-muted">Prices are set in the admin site</p>
+  </div>
+  <div class="flex gap-4"><div class="rounded-2xl border border-line bg-white shadow-soft w-[448px] p-5">
+  <div class="flex items-center justify-between">
+    <span class="text-[14px] font-bold text-brand">Basic</span>
+    <span class="text-[11px] font-medium text-muted">99 EGP / month</span>
+  </div>
+  <div class="mt-4 flex items-end justify-between">
+    <div><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Revenue in period</p>
+      <p class="mt-1 text-[23px] font-bold leading-none text-brand">0 EGP</p></div>
+    <div class="text-right"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Active subscribers</p>
+      <p class="mt-1 text-[23px] font-bold leading-none text-brand">218</p></div>
+  </div>
+  <div class="mt-4">
+    <div class="flex items-center justify-between text-[10px] text-muted"><span>Share of revenue</span><span class="font-semibold text-brand">0%</span></div>
+    <div class="mt-1.5 h-2 w-full rounded-full bg-[#eef3f6]"><div class="h-2 rounded-full bg-brand" style="width:0px"></div></div>
+  </div>
+  <p class="mt-3 border-t border-line pt-3 text-[11px] text-muted"><b class="font-semibold text-brand">0</b> new subscribers in the period</p>
+</div><div class="rounded-2xl border border-line bg-white shadow-soft w-[448px] p-5">
+  <div class="flex items-center justify-between">
+    <span class="text-[14px] font-bold text-brand">Standard</span>
+    <span class="text-[11px] font-medium text-muted">199 EGP / month</span>
+  </div>
+  <div class="mt-4 flex items-end justify-between">
+    <div><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Revenue in period</p>
+      <p class="mt-1 text-[23px] font-bold leading-none text-brand">0 EGP</p></div>
+    <div class="text-right"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Active subscribers</p>
+      <p class="mt-1 text-[23px] font-bold leading-none text-brand">191</p></div>
+  </div>
+  <div class="mt-4">
+    <div class="flex items-center justify-between text-[10px] text-muted"><span>Share of revenue</span><span class="font-semibold text-brand">0%</span></div>
+    <div class="mt-1.5 h-2 w-full rounded-full bg-[#eef3f6]"><div class="h-2 rounded-full bg-brand" style="width:0px"></div></div>
+  </div>
+  <p class="mt-3 border-t border-line pt-3 text-[11px] text-muted"><b class="font-semibold text-brand">0</b> new subscribers in the period</p>
+</div><div class="rounded-2xl border border-line bg-white shadow-soft w-[448px] p-5">
+  <div class="flex items-center justify-between">
+    <span class="text-[14px] font-bold text-brand">Premium</span>
+    <span class="text-[11px] font-medium text-muted">299 EGP / month</span>
+  </div>
+  <div class="mt-4 flex items-end justify-between">
+    <div><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Revenue in period</p>
+      <p class="mt-1 text-[23px] font-bold leading-none text-brand">0 EGP</p></div>
+    <div class="text-right"><p class="text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">Active subscribers</p>
+      <p class="mt-1 text-[23px] font-bold leading-none text-brand">77</p></div>
+  </div>
+  <div class="mt-4">
+    <div class="flex items-center justify-between text-[10px] text-muted"><span>Share of revenue</span><span class="font-semibold text-brand">0%</span></div>
+    <div class="mt-1.5 h-2 w-full rounded-full bg-[#eef3f6]"><div class="h-2 rounded-full bg-brand" style="width:0px"></div></div>
+  </div>
+  <p class="mt-3 border-t border-line pt-3 text-[11px] text-muted"><b class="font-semibold text-brand">0</b> new subscribers in the period</p>
+</div></div>
+</div></div>
+</main>
+</div>
+<div class="hkbar" id="hkbar">
+  <div class="hkrow">
+    <button class="hkbtn" id="hkback" type="button">← Back</button>
+    <span class="hkcur" title="current screen">Owner · Dashboard, empty period</span>
+    <button class="hkbtn" id="hkjumpbtn" type="button">All 53 screens ▾</button>
+    <a class="hkbtn" href="admin-packages.html">Admin site →</a>
+    <span class="hkzoom"><button class="hkbtn" id="hkzo" type="button" title="zoom out">−</button><span id="hkzoomlabel">100%</span><button class="hkbtn" id="hkzi" type="button" title="zoom in">+</button><button class="hkbtn" id="hkzf" type="button" title="fit to window">Fit</button></span>
+    <span class="hkhint">Prototype aid · design only, no real data · dashed outline = not wired</span>
+  </div>
+  <div class="hkjump" id="hkjump" hidden>
+    <div class="hkcols">
+      <div><p class="hkh">Admin · 43 screens</p><ul><li><a href="admin-change-password.html">Change password form</a></li><li><a href="admin-change-password-error.html">Change password, wrong current password</a></li><li><a href="admin-exercise-disable-confirm.html">Disable an exercise, confirmation</a></li><li><a href="admin-exercise-edit.html">Edit an exercise</a></li><li><a href="admin-exercise-new.html">New exercise form</a></li><li><a href="admin-exercise-new-error.html">New exercise, validation errors</a></li><li><a href="admin-exercise-saved.html">Exercise saved</a></li><li><a href="admin-exercises.html">Exercises table</a></li><li><a href="admin-exercises-empty.html">Exercises, empty</a></li><li><a href="admin-exercises-error.html">Exercises, error</a></li><li><a href="admin-exercises-no-match.html">Exercises, no search match</a></li><li><a href="admin-login.html">Admin login</a></li><li><a href="admin-login-error.html">Admin login, error</a></li><li><a href="admin-login-loading.html">Admin login, signing in</a></li><li><a href="admin-login-suspended.html">Admin login, suspended account</a></li><li><a href="admin-package-disable-confirm.html">Disable a package, confirmation</a></li><li><a href="admin-package-edit.html">Edit a package</a></li><li><a href="admin-package-new.html">New package form</a></li><li><a href="admin-package-new-error.html">New package, validation errors</a></li><li><a href="admin-package-saved.html">Package saved</a></li><li><a href="admin-packages.html">Packages table</a></li><li><a href="admin-packages-empty.html">Packages, empty</a></li><li><a href="admin-packages-error.html">Packages, error</a></li><li><a href="admin-packages-loading.html">Packages, loading</a></li><li><a href="admin-packages-no-match.html">Packages, no search match</a></li><li><a href="admin-profile.html">Admin profile</a></li><li><a href="admin-reset-code-error.html">Reset password, wrong code</a></li><li><a href="admin-reset-password.html">Reset password, step 2 and 3</a></li><li><a href="admin-reset-request.html">Reset password, step 1</a></li><li><a href="admin-reset-success.html">Reset password, done</a></li><li><a href="admin-signout-everywhere.html">Admin sign out everywhere, confirm</a></li><li><a href="admin-subscriptions.html">Subscriptions table</a></li><li><a href="admin-subscriptions-empty.html">Subscriptions, no match</a></li><li><a href="admin-subscriptions-error.html">Subscriptions, error</a></li><li><a href="admin-user-delete-confirm.html">User profile, delete confirmation</a></li><li><a href="admin-user-profile.html">User profile</a></li><li><a href="admin-user-reset-sent.html">Password reset sent</a></li><li><a href="admin-user-suspend-confirm.html">Suspend a user, confirmation</a></li><li><a href="admin-user-suspended.html">User profile, suspended</a></li><li><a href="admin-users.html">Users table with search</a></li><li><a href="admin-users-deleted.html">User deleted</a></li><li><a href="admin-users-empty.html">Users, no search match</a></li><li><a href="admin-users-error.html">Users, error</a></li></ul></div>
+      <div><p class="hkh">Owner · 10 screens</p><ul><li><a href="owner-account-menu.html">Owner account menu</a></li><li><a href="owner-change-password.html">Owner change password form</a></li><li><a href="owner-custom-range.html">Owner custom range picker</a></li><li><a href="owner-dashboard.html">Business dashboard</a></li><li><a href="owner-dashboard-empty.html" class="on">Dashboard, empty period</a></li><li><a href="owner-dashboard-error.html">Dashboard, error</a></li><li><a href="owner-export.html">Owner export PDF</a></li><li><a href="owner-profile.html">Owner profile</a></li><li><a href="owner-profile-edit.html">Owner profile, edit</a></li><li><a href="owner-signout-everywhere.html">Owner sign out everywhere, confirm</a></li></ul></div>
+    </div>
+    <div class="hkvars"><p class="hkh">This screen's other states</p><ul><li><a href="owner-dashboard.html">Business dashboard</a></li><li><a href="owner-dashboard-error.html">Dashboard, error</a></li></ul></div>
+  </div>
+</div>
+<script src="proto.js"></script>
+</body></html>

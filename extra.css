@@ -1,0 +1,36 @@
+/* Additions for the frames added on 18 Dec 2026. app.css is the compiled
+   Tailwind build and is left untouched; these are the few utilities the new
+   frames use and the build does not contain. */
+.wrap, .wrap * { white-space: normal; }
+.skel { display: inline-block; border-radius: 6px; background: #e9eff3; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; margin-top: 24px; }
+.stack > * + * { margin-top: 16px; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.my-1 { margin-top: 4px; margin-bottom: 4px; }
+.ml-1 { margin-left: 4px; }
+.gap-0\.5 { gap: 2px; }
+.p-2 { padding: 8px; }
+.px-2 { padding-left: 8px; padding-right: 8px; }
+.py-14 { padding-top: 56px; padding-bottom: 56px; }
+.rounded { border-radius: 4px; }
+.h-3 { height: 12px; }
+.w-11 { width: 44px; }
+.last\:border-0:last-child { border-bottom: 0; }
+.bg-\[\#8fa6b4\] { background: #8fa6b4; }
+.bg-\[\#cfdde5\] { background: #cfdde5; }
+.bg-\[\#e2ebf1\] { background: #e2ebf1; }
+.bg-\[\#e6f1f6\] { background: #e6f1f6; }
+.text-\[\#c3ced6\] { color: #c3ced6; }
+.h-\[44px\] { height: 44px; }
+.max-w-\[420px\] { max-width: 420px; }
+.max-w-\[440px\] { max-width: 440px; }
+.top-\[66px\] { top: 66px; }
+.top-\[132px\] { top: 132px; }
+.right-8 { right: 32px; }
+.w-\[236px\] { width: 236px; }
+.w-\[340px\] { width: 340px; }
+.translate-x-0 { transform: translateX(0); }
+.translate-x-\[18px\] { transform: translateX(18px); }
+.border-\[\#f2ddb5\] { border-color: #f2ddb5; }
+.bg-\[\#fdf6e7\] { background: #fdf6e7; }
+.text-\[\#7a4b00\] { color: #7a4b00; }
